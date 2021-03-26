@@ -32,6 +32,12 @@
    - implementing Complete Streets policies;
    - incorporating Green Streets and green infrastructure into Complete Streets projects; and,
    - prioritizing health, equity and fairness in transportation expenditures and project selection.
+- Green Streets use green infrastructure practices installed within the public right-of-way to manage stormwater while preserving the primary function of a street as a conduit for vehicles, pedestrians, bicyclists, and transit riders. Green infrastructure practices enable stormwater and melting snow to soak into soils near where they fall, keeping polluted runoff out of the storm and sewer system to improve water quality while minimizing localized flooding. Permeable pavements, stormwater planters and tree pits, bioswales, and rain gardens are examples of Green Street practices. These features can be placed along sidewalks, bike lanes, vehicle lanes, road shoulders, curb extensions and in parking spaces.
+- Green Streets and Complete Streets can complement each other by:
+   - Creating an inviting and comfortable walking and bicycling environment by incorporating green infrastructure elements, such as street trees and rain gardens that provide shade and remove pollutants from the air
+   - Minimizing flooding along streets and sidewalks that interferes with and discourages walking and bicycling
+   - Achieving efficiencies and cost savings when improvements are designed and constructed concurrently
+   - Aiding in pedestrian safety by using green infrastructure installations to slow down traffic 
 
 
 ### Philadephia
