@@ -11,6 +11,15 @@
 
 ### Seattle
 - In Streets Illustrated, they've adopted the Dutch concept of a woonerf (aka a living street) which has the goal of opening much more of that space to broader human and natural purposes, converting pavement to parks, adding plants to not only calm traffic but also create new public space.
+- Stormwater management in Seattle: https://youtu.be/bsNjk0gpir4
+   - rain gardens
+   - permeable pavements
+   - vegetative roofs
+   - etc
+- “Green Streets” that are “designed to emphasize pedestrian amenities and landscaping in areas that have dense, residential land uses.”
+- https://streetsillustrated.seattle.gov/urban-design/green-streets/
+- https://www.sightline.org/2018/08/10/seattle-green-and-complete-streets/
+- https://nacto.org/case-study/bell-street-park-seattle/
 
 ### Portland
 
