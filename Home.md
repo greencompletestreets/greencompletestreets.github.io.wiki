@@ -1,8 +1,10 @@
 # Green Complete Streets
+- https://www.sightline.org/2018/08/07/how-complete-streets-can-be-green-streets/#1533581278930-3938a1c7-4a7a
 
 ## Use Cases
 
 ### Vancouver
+- https://www.sightline.org/2018/08/08/vancouver-street-design-complete-streets/
 - Vancouver and its green efforts in busier and denser areas
 
 
@@ -22,9 +24,10 @@
 - https://www.sightline.org/2018/08/10/seattle-green-and-complete-streets/
 - https://nacto.org/case-study/bell-street-park-seattle/
 - http://www.seattle.gov/trees/management/canopy-cover
+- https://nacto.org/case-study/bell-street-park-seattle/
 
 ### Portland
-
+- https://www.sightline.org/2018/08/09/portland-street-design-complete-streets-greenways/
 
 ### New Jersey
 - https://www.state.nj.us/transportation/eng/completestreets/pdf/CS_Model_Policy_2019.pdf
