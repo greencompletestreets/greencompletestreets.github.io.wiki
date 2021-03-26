@@ -17,9 +17,11 @@
    - vegetative roofs
    - etc
 - “Green Streets” that are “designed to emphasize pedestrian amenities and landscaping in areas that have dense, residential land uses.”
+- http://www.seattle.gov/Documents/Departments/SDOT/PlanningProgram/CompSt_Checklist.pdf
 - https://streetsillustrated.seattle.gov/urban-design/green-streets/
 - https://www.sightline.org/2018/08/10/seattle-green-and-complete-streets/
 - https://nacto.org/case-study/bell-street-park-seattle/
+- http://www.seattle.gov/trees/management/canopy-cover
 
 ### Portland
 
