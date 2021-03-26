@@ -27,6 +27,12 @@
 
 
 ### New Jersey
+- https://www.state.nj.us/transportation/eng/completestreets/pdf/CS_Model_Policy_2019.pdf
+- The Model Complete Streets Policy incorporates the latest best practices recommended by the National Complete Streets Coalition (NCSC), a program of Smart Growth America, which updated its policy guidance in 2018 based on decades of research on effective policies and practices. - - The elements of this Model Complete Streets Policy sharpen the focus on:
+   - implementing Complete Streets policies;
+   - incorporating Green Streets and green infrastructure into Complete Streets projects; and,
+   - prioritizing health, equity and fairness in transportation expenditures and project selection.
+
 
 ### Philadephia
 - released a Green Streets Design Manual in 2016: https://www.phila.gov/documents/green-streets-design-manual/ 
