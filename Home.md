@@ -3,12 +3,30 @@
 ## Use Cases
 
 ### Vancouver
+- Vancouver and its green efforts in busier and denser areas
+
+
+### Toronto
+- describe the integration of inclusive transportation and green infrastructure as truly “joined up thinking.”
 
 ### Seattle
+- In Streets Illustrated, they've adopted the Dutch concept of a woonerf (aka a living street) which has the goal of opening much more of that space to broader human and natural purposes, converting pavement to parks, adding plants to not only calm traffic but also create new public space.
 
 ### Portland
 
+
 ### New Jersey
 
+### Philadephia
+- released a Green Streets Design Manual in 2016: https://www.phila.gov/documents/green-streets-design-manual/ 
+- one of the architects of the program was Mami Hara - moved to Seattle Public Utilities (SPU) in 2016 [1]
+- bring nature to the right-of-way is central to the Green City, Clean Waters plan [1] 
+- goal to convert 10,000 acres of impervious pavement to rain-water absorbing greenery, under a 25-year project to slash combined sewer overflows and comply with federal law. [1]
 
+
+
+## Resources
+[1] https://www.sightline.org/2018/08/07/how-complete-streets-can-be-green-streets/#1533581278930-3938a1c7-4a7a
+
+- “Trees and other plants clean the air, add economic value to real estate and commercial sales and they make places where people want to be,” said John Massengale, co-author with Victor Dover of Street Design: the Secret to Great Cities and Towns (Wiley 2013). “Perhaps most importantly, they slow cars down, which is critical to achieving Vision Zero.”
 
