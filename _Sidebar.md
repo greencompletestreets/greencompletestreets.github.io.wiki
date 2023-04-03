@@ -3,10 +3,10 @@
 - [Permeable Pavements](./Permeable_Pavements)
 
 # Protected Bike Lanes
-- [Green Examples](./Green_Protected_Bike_Lanes)
+- [Examples of Green Protected Bike Lanes](./Green_Protected_Bike_Lanes)
 
 # Traffic Calming
-- [Green Examples](./Green_Traffic_Calming)
+- [Examples of Green Traffic Calming](./Green_Traffic_Calming)
 
 # Planning & Policy
 - [Green (Complete) Streets Plans](./Green_Streets_Plans)
