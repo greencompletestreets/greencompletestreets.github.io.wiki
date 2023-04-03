@@ -9,7 +9,7 @@
 - [Green Examples](./Green_Traffic_Calming)
 
 # Planning & Policy
-- [Green (Complete) Streets Plans](./Green_Streets_Plans
+- [Green (Complete) Streets Plans](./Green_Streets_Plans)
 
 ## Standards
 - [NACTO Guidance](./NACTO_Guidance)
