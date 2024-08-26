@@ -86,6 +86,10 @@ This design aesthetic will ensure that your website is not only visually appeali
         - [National Complete Streets Coalition](https://smartgrowthamerica.org/program/national-complete-streets-coalition/)
 - **CTA:** “Join Our Community” button leading to a sign-up page for newsletters or updates.
 
+#### About Me
+**Advocate for People-First, Inclusive, and User-Centric Green Streets**
+April Webster is a software engineer and data scientist who channels her passion for environmental sustainability, usability, and inclusivity into shaping the future of urban design through her advocacy work. Over the past half-decade, she has emerged as a leader in the green complete streets movement, championing sustainable and innovative transportation solutions that prioritize user experience, safety, and community connectivity. In her roles as co-chair of the MTC Active Transportation Working Group, vice-chair of the Caltrans District 4 Bicycle Advisory Committee, and a member of the SVBC Policy Advisory Committee, she tirelessly advocates for people-first streets that are climate-resilient and designed for all users. 
+
 ---
 
 ### 3. Benefits Page
