@@ -1,83 +1,159 @@
-# Green Complete Streets
+# Green Complete Streets Informational Website
 
-## Use Cases
+## 1. Home Page
 
-### Canada
-- https://www.completestreetsforcanada.ca/wp-content/uploads/2020/10/CompleteStreets_Academic_Review.pdf
+### Hero Section
+- **Title:** "Green Complete Streets: Building Sustainable, People-First Communities"
+- **Subtitle:** "Learn how green complete streets create safer, more inclusive, and climate-resilient urban spaces."
+- **Call to Action (CTA):** “Explore Our Mission” button leading to the About Us page.
+- **Background Image:** A vibrant, green urban street scene with cyclists, pedestrians, and green infrastructure.
+  - **Reference:** [Division Streetscape Project - Portland](https://www.portlandoregon.gov/transportation/66980)
 
-### Vancouver
-- https://www.sightline.org/2018/08/08/vancouver-street-design-complete-streets/
-- Vancouver and its green efforts in busier and denser areas
+### Benefits Section
+- **Title:** "Why Green Complete Streets Matter"
+- **Bullet Points:**
+  - Reduce urban heat island effects.
+    - **Reference:** [EPA on Urban Heat Islands](https://www.epa.gov/heatislands/heat-island-compendium)
+  - Improve air and water quality.
+    - **Reference:** [American Rivers - Green Infrastructure](https://www.americanrivers.org/threats-solutions/clean-water/green-infrastructure/)
+  - Enhance safety for all users.
+    - **Reference:** [National Complete Streets Coalition](https://smartgrowthamerica.org/program/national-complete-streets-coalition/)
+  - Foster economic growth and community engagement.
+    - **Reference:** [Urban Land Institute on Economic Benefits](https://americas.uli.org/research/centers-initiatives/sustainable-communities/green-infrastructure/)
+- **CTA:** “Learn More About the Benefits” button leading to the Benefits page.
+
+### Case Studies Preview
+- **Title:** "Real-World Success Stories"
+- **Brief Description:** Highlights from successful green complete street projects.
+- **CTA:** “See Case Studies” button leading to the Case Studies page.
+
+---
+
+## 2. About Us Page
+
+- **Title:** "Our Commitment to Sustainable, Inclusive Streets"
+- **Content:**
+  - Overview of your mission, vision, and the importance of green complete streets.
+  - Mention key partnerships with organizations like the National Complete Streets Coalition or the Green Streets Initiative.
+    - **Reference:** [National Complete Streets Coalition](https://smartgrowthamerica.org/program/national-complete-streets-coalition/)
+- **CTA:** “Join Our Community” button leading to a sign-up page for newsletters or updates.
+
+---
+
+## 3. Benefits Page
+
+- **Title:** "The Many Benefits of Green Complete Streets"
+- **Sections:**
+  - **Environmental Benefits:** Explains how green streets help manage stormwater, reduce pollution, and support biodiversity.
+    - **Example:** The Chicago Green Alley Program reduces flooding and improves water quality by integrating permeable pavements and bioswales.
+      - **Reference:** [Chicago Green Alley Program](https://www.chicago.gov/city/en/depts/cdot/supp_info/chicagogreenalley.html)
+  - **Social Benefits:** Discusses how these streets enhance safety, accessibility, and quality of life for all community members.
+    - **Example:** New York City’s 9th Avenue Complete Street significantly reduced pedestrian injuries.
+      - **Reference:** [NYC 9th Avenue Complete Street](https://nacto.org/case-study/9th-avenue-complete-street/)
+  - **Economic Benefits:** Describes the positive impact on property values, local businesses, and urban revitalization.
+    - **Example:** The Indianapolis Cultural Trail increased property values by nearly $1 billion.
+      - **Reference:** [Indianapolis Cultural Trail](https://www.indy.gov/activity/cultural-trail)
+- **Images:** Relevant images depicting each benefit, such as green infrastructure, active transportation, and bustling local businesses.
+- **CTA:** “Get Involved” button leading to an advocacy or volunteer page.
+
+---
+
+## 4. Definitions Page
+
+- **Title:** "Understanding Key Terms"
+- **Content:**
+  - **Green Infrastructure:** Refers to sustainable stormwater management techniques, like rain gardens and permeable pavements.
+    - **Reference:** [EPA on Green Infrastructure](https://www.epa.gov/green-infrastructure/what-green-infrastructure)
+  - **Complete Streets:** Streets designed to accommodate all users, including pedestrians, cyclists, motorists, and public transport.
+    - **Reference:** [Complete Streets - Smart Growth America](https://smartgrowthamerica.org/program/national-complete-streets-coalition/)
+  - **Sustainable Streets:** Streets that incorporate environmentally friendly practices, reducing their carbon footprint.
+    - **Reference:** [SF Sustainable Streets](https://www.sfmta.com/projects/sustainable-streets-plan)
+- **Visual Elements:** Infographics or diagrams that explain these concepts visually.
+- **CTA:** “Read Our Glossary” button leading to a detailed glossary or FAQs page.
+
+---
+
+## 5. Case Studies Page
+
+- **Title:** "Green Complete Streets in Action"
+- **Content:**
+  - **Case Study 1: San Francisco's Valencia Street**
+    - **Location:** San Francisco, CA
+    - **Summary:** Integration of green infrastructure, bike lanes, and pedestrian-friendly design.
+    - **Design Elements:** Bioswales, bike lanes, pedestrian crossings.
+    - **Outcomes:** Reduced traffic accidents, improved stormwater management.
+    - **Images:** Before and after photos, maps, diagrams.
+    - **Reference:** [Portland Division Streetscape Project](https://www.portlandoregon.gov/transportation/66980)
+  - **Case Study 2: San Jose's Better Bikeways Initiative**
+    - **Location:** San Jose, CA
+    - **Summary:** Creation of protected bike lanes, green infrastructure, and improved cyclist safety.
+    - **Design Elements:** Protected bike lanes, tree canopies, bioswales.
+    - **Outcomes:** Increased cycling rates, reduced heat islands.
+    - **Images:** Photos of bike lanes, tree canopies.
+    - **Reference:** [San Jose Better Bikeways](https://www.sanjoseca.gov/your-government/departments-offices/transportation/bike-pedestrian-safety/better-bikewayssj)
+  - **More Case Studies:** Summaries with links to full descriptions.
+- **CTA:** “See More Examples” button leading to an expanded case study archive.
+
+---
+
+## 6. Policies Page
+
+- **Title:** "Policies Supporting Green Complete Streets"
+- **Content:**
+  - **National Policies:** Overview of federal policies like the Federal Highway Administration’s Complete Streets initiative.
+    - **Reference:** [FHWA Complete Streets](https://www.fhwa.dot.gov/environment/bicycle_pedestrian/overview/cs_guidance.cfm)
+  - **State Policies:** Example of California’s Complete Streets Act (AB 1358) and the Green Streets section from California’s DIB-94.
+    - **Reference:** [California DIB-94 Guidelines](https://dot.ca.gov/-/media/dot-media/programs/design/documents/dib-94-cxx.pdf)
+  - **Local Policies:** Discussion of local ordinances, like Seattle’s green streets ordinance promoting green infrastructure.
+    - **Reference:** [Seattle Green Streets](https://www.seattle.gov/transportation/projects-and-programs/programs/green-streets-program)
+- **Images:** Relevant images like policy maps or policy-related infographics.
+- **CTA:** “Advocate for Change” button leading to a page with resources on how to advocate for policy change in your community.
+
+---
+
+## 7. Design Guidelines Page
+
+- **Title:** "Designing Effective Green Complete Streets"
+- **Content:**
+  - **Best Practices:** Overview of best practices in design, including DIB-94 and other guidelines.
+    - **Reference:** [California DIB-94 Guidelines](https://dot.ca.gov/-/media/dot-media/programs/design/documents/dib-94-cxx.pdf)
+  - **Design Elements:** Sections on different design elements like bike lanes, green infrastructure, pedestrian zones, etc.
+    - **Example:** Protected bike lanes and their safety benefits.
+      - **Reference:** [NACTO Bike Lanes Guidelines](https://nacto.org/publication/urban-bikeway-design-guide/cycle-tracks/)
+  - **Images:** Diagrams and illustrations of design elements.
+- **CTA:** “Download Design Resources” button leading to downloadable PDFs or external resources.
+
+---
+
+## 8. Examples Page
+
+- **Title:** "Examples of Green Complete Streets"
+- **Content:**
+  - **Gallery:** A collection of different green complete street designs from around the world.
+    - **Example 1: Copenhagen’s Blue-Green Streets**
+      - **Reference:** [Copenhagen Blue-Green Streets](https://stateofgreen.com/en/partners/state-of-green/news/copenhagens-blue-green-infrastructure/)
+    - **Example 2: Barcelona’s Superblocks**
+      - **Reference:** [Barcelona Superblocks](https://ajuntament.barcelona.cat/superilles/en/)
+  - **Short Descriptions:** Each example should include the location, a brief overview of the project, and the design elements used.
+  - **Images:** High-quality photos and diagrams.
+- **CTA:** “Share Your Examples” button leading to a submission form for users to share their own examples.
+
+---
+
+## 9. Contact/Engage Page
+
+- **Title:** "Get in Touch and Get Involved"
+- **Content:**
+  - **Contact Form:** Form for inquiries.
+  - **Newsletter Sign-Up:** Form for subscribing to newsletters or updates.
+  - **Social Media Links:** Icons linking to social media profiles.
+- **CTA:** “Join Our Community” button for subscriptions.
+
+---
+
+## 10. Footer
+
+- **Quick Links:** Links to all the main pages.
+- **Contact Information
 
 
-### Toronto
-- describe the integration of inclusive transportation and green infrastructure as truly “joined up thinking.”
-
-### Seattle
-- In Streets Illustrated, they've adopted the Dutch concept of a woonerf (aka a living street) which has the goal of opening much more of that space to broader human and natural purposes, converting pavement to parks, adding plants to not only calm traffic but also create new public space.
-- Stormwater management in Seattle: https://youtu.be/bsNjk0gpir4
-   - rain gardens
-   - permeable pavements
-   - vegetative roofs
-   - etc
-- “Green Streets” that are “designed to emphasize pedestrian amenities and landscaping in areas that have dense, residential land uses.”
-- http://www.seattle.gov/Documents/Departments/SDOT/PlanningProgram/CompSt_Checklist.pdf
-- https://streetsillustrated.seattle.gov/urban-design/green-streets/
-- https://www.sightline.org/2018/08/10/seattle-green-and-complete-streets/
-- https://nacto.org/case-study/bell-street-park-seattle/
-- http://www.seattle.gov/trees/management/canopy-cover
-- https://nacto.org/case-study/bell-street-park-seattle/
-
-### Portland
-- https://www.sightline.org/2018/08/09/portland-street-design-complete-streets-greenways/
-
-### New Jersey
-- https://www.state.nj.us/transportation/eng/completestreets/pdf/CS_Model_Policy_2019.pdf
-- http://njbikeped.org/wp-content/uploads/2017/03/Somerville-Case-Study-Report-Final-3-24.pdf
-- The Model Complete Streets Policy incorporates the latest best practices recommended by the National Complete Streets Coalition (NCSC), a program of Smart Growth America, which updated its policy guidance in 2018 based on decades of research on effective policies and practices. - - The elements of this Model Complete Streets Policy sharpen the focus on:
-   - implementing Complete Streets policies;
-   - incorporating Green Streets and green infrastructure into Complete Streets projects; and,
-   - prioritizing health, equity and fairness in transportation expenditures and project selection.
-- Green Streets use green infrastructure practices installed within the public right-of-way to manage stormwater while preserving the primary function of a street as a conduit for vehicles, pedestrians, bicyclists, and transit riders. Green infrastructure practices enable stormwater and melting snow to soak into soils near where they fall, keeping polluted runoff out of the storm and sewer system to improve water quality while minimizing localized flooding. Permeable pavements, stormwater planters and tree pits, bioswales, and rain gardens are examples of Green Street practices. These features can be placed along sidewalks, bike lanes, vehicle lanes, road shoulders, curb extensions and in parking spaces.
-- Green Streets and Complete Streets can complement each other by:
-   - Creating an inviting and comfortable walking and bicycling environment by incorporating green infrastructure elements, such as street trees and rain gardens that provide shade and remove pollutants from the air
-   - Minimizing flooding along streets and sidewalks that interferes with and discourages walking and bicycling
-   - Achieving efficiencies and cost savings when improvements are designed and constructed concurrently
-   - Aiding in pedestrian safety by using green infrastructure installations to slow down traffic 
-
-#### Reasons to adopt Complete Streets
-1. Provide an equitable transportation system that serves
-all residents.
-2. Reduce rates of injury and death from traffic crashes
-and improve road safety for all users.
-3. Shift transportation investments to safer, better-functioning
-streets, gradually creating Complete Streets networks and
-saving money by reducing the need for costly retrofits.
-4. Provide more transportation options and reduce traffic
-congestion, increasing transportation network capacity.
-5. Improve air quality and reduce localized flooding by
-installing green stormwater infrastructure, street trees,
-and other vegetation.
-6. Reduce rates of asthma and other respiratory issues by
-improving air quality through reduced traffic congestion
-and emissions.
-7. Encourage walking and bicycling, healthy habits that
-reduce rates of chronic diseases such as diabetes, heart
-disease, cancer and stroke through increased physical
-activity.
-8. Promote health equity by providing people who
-typically face significant barriers to better health with
-more opportunities to live healthier lives. 
-
-### Philadephia
-- released a Green Streets Design Manual in 2016: https://www.phila.gov/documents/green-streets-design-manual/ 
-- one of the architects of the program was Mami Hara - moved to Seattle Public Utilities (SPU) in 2016 [1]
-- bring nature to the right-of-way is central to the Green City, Clean Waters plan [1] 
-- goal to convert 10,000 acres of impervious pavement to rain-water absorbing greenery, under a 25-year project to slash combined sewer overflows and comply with federal law. [1]
-
-
-
-## Resources
-[1] https://www.sightline.org/2018/08/07/how-complete-streets-can-be-green-streets/#1533581278930-3938a1c7-4a7a
-
-- “Trees and other plants clean the air, add economic value to real estate and commercial sales and they make places where people want to be,” said John Massengale, co-author with Victor Dover of Street Design: the Secret to Great Cities and Towns (Wiley 2013). “Perhaps most importantly, they slow cars down, which is critical to achieving Vision Zero.”
