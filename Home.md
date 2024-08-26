@@ -1,15 +1,59 @@
-# Green Complete Streets Informational Website
+# Green Complete Streets Resource Hub
 
-## 1. Home Page
+## General Design Aesthetic
 
-### Hero Section
+The design aesthetic of your website plays a crucial role in conveying the values and goals of green complete streets. The aesthetic should be clean, modern, and welcoming, emphasizing environmental sustainability, inclusivity, and user-friendliness. Here’s a breakdown of the key design elements:
+
+### Color Scheme
+- **Earth Tones:** Utilize a palette inspired by nature, such as greens, browns, and soft blues, to evoke a sense of calm and connection to the environment. Green should be the dominant color, symbolizing sustainability and growth.
+- **Accent Colors:** Use brighter colors like yellow or orange sparingly as accents to draw attention to important calls to action or to highlight key sections of the site. These colors can also be used to represent energy, warmth, and community engagement.
+- **Neutral Backgrounds:** Stick to light, neutral backgrounds like white or light gray to keep the content easy to read and the overall design uncluttered. This also helps the vibrant greens and accents stand out.
+
+### Typography
+- **Font Choice:** Opt for clean, modern sans-serif fonts such as **Roboto**, **Lato**, or **Open Sans** for readability and a contemporary look. These fonts are widely used in web design for their clarity and accessibility.
+- **Headings:** Use bold versions of your chosen font for headings to create a clear hierarchy and guide the reader through the content. Headings should be larger and possibly in a darker shade of your primary color to make them stand out.
+- **Body Text:** Keep the body text in a standard weight and size (around 16px to 18px), ensuring it’s easily readable on all devices. A dark gray or charcoal color works well for body text, offering a softer contrast than pure black.
+
+### Imagery
+- **High-Quality Photos:** Use high-resolution images that showcase real-world examples of green complete streets. Photos should highlight the integration of green infrastructure, active transportation, and community spaces.
+- **Natural Elements:** Incorporate images of trees, plants, water features, and natural landscapes to reinforce the environmental focus of the website. These images can be used as backgrounds, section dividers, or in galleries.
+- **Human-Centered Imagery:** Include photos of diverse people using the spaces—walking, biking, enjoying public areas—emphasizing inclusivity and the human-centered design of green complete streets.
+
+### Layout and Spacing
+- **Responsive Design:** Ensure the website is fully responsive, adapting to different screen sizes and devices. The layout should adjust seamlessly, providing an optimal experience whether the user is on a desktop, tablet, or smartphone.
+- **Generous White Space:** Use white space effectively to avoid clutter and improve the readability of your content. White space around text, images, and buttons helps create a clean, open look, making the website feel modern and inviting.
+- **Grid Layout:** Employ a grid-based layout to organize content systematically. This helps maintain alignment and consistency across different sections, contributing to a professional appearance.
+
+### Navigation
+- **Sticky Navigation Bar:** Implement a sticky navigation bar at the top of the page that remains visible as users scroll down. This enhances user experience by making it easy to access other sections of the website without needing to scroll back up.
+- **Simple and Clear Menus:** Keep navigation menus simple and easy to understand, with clear labels that direct users to the most important sections of the site. Use drop-down menus for subcategories if necessary, but avoid overwhelming the user with too many options at once.
+- **Call to Action (CTA) Buttons:** Design CTA buttons to be prominent but not intrusive. They should stand out against the background (using an accent color) and have clear, action-oriented text like “Learn More,” “Get Involved,” or “Download Resources.”
+
+### Interactivity and Accessibility
+- **Interactive Elements:** Incorporate interactive elements like hover effects on buttons and images, smooth scroll animations, and clickable infographics. These elements can make the website feel more dynamic and engaging without overwhelming the user.
+- **Accessibility:** Ensure that the design meets web accessibility standards (WCAG). Use alt text for images, provide transcripts for videos, and ensure that color contrast is sufficient for users with visual impairments. Include keyboard navigation and screen reader compatibility to make the site accessible to everyone.
+
+### Footer Design
+- **Consistent Footer:** Keep the footer design consistent across all pages, with quick links to important sections, contact information, and social media icons. The footer can also include a newsletter sign-up form and a brief tagline summarizing the site’s mission.
+- **Background Color:** Use a darker shade of your primary color or a neutral tone for the footer to distinguish it from the main content areas, while maintaining the overall color scheme.
+
+### Overall Tone and Message
+The overall tone of the design should be positive, forward-thinking, and community-focused, reflecting the values of sustainability, inclusivity, and urban livability that are central to green complete streets. The design should inspire users to learn more, get involved, and take action towards creating greener, more livable cities.
+
+This design aesthetic will ensure that your website is not only visually appealing but also functional, accessible, and aligned with the mission of promoting green complete streets.
+
+
+## Outline
+### 1. Home Page
+
+#### Hero Section
 - **Title:** "Green Complete Streets: Building Sustainable, People-First Communities"
 - **Subtitle:** "Learn how green complete streets create safer, more inclusive, and climate-resilient urban spaces."
 - **Call to Action (CTA):** “Explore Our Mission” button leading to the About Us page.
 - **Background Image:** A vibrant, green urban street scene with cyclists, pedestrians, and green infrastructure.
   - **Reference:** [Division Streetscape Project - Portland](https://www.portlandoregon.gov/transportation/66980)
 
-### Benefits Section
+#### Benefits Section
 - **Title:** "Why Green Complete Streets Matter"
 - **Bullet Points:**
   - Reduce urban heat island effects.
@@ -22,14 +66,14 @@
     - **Reference:** [Urban Land Institute on Economic Benefits](https://americas.uli.org/research/centers-initiatives/sustainable-communities/green-infrastructure/)
 - **CTA:** “Learn More About the Benefits” button leading to the Benefits page.
 
-### Case Studies Preview
+#### Case Studies Preview
 - **Title:** "Real-World Success Stories"
 - **Brief Description:** Highlights from successful green complete street projects.
 - **CTA:** “See Case Studies” button leading to the Case Studies page.
 
 ---
 
-## 2. About Us Page
+### 2. About Us Page
 
 - **Title:** "Our Commitment to Sustainable, Inclusive Streets"
 - **Content:**
@@ -44,7 +88,7 @@
 
 ---
 
-## 3. Benefits Page
+### 3. Benefits Page
 
 - **Title:** "The Many Benefits of Green Complete Streets"
 - **Sections:**
@@ -62,7 +106,7 @@
 
 ---
 
-## 4. Definitions Page
+### 4. Definitions Page
 
 - **Title:** "Understanding Key Terms"
 - **Content:**
@@ -77,7 +121,7 @@
 
 ---
 
-## 5. Case Studies Page
+### 5. Case Studies Page
 
 - **Title:** "Green Complete Streets in Action"
 - **Content:**
@@ -100,7 +144,7 @@
 
 ---
 
-## 6. Policies Page
+### 6. Policies Page
 
 - **Title:** "Policies Supporting Green Complete Streets"
 - **Content:**
@@ -115,7 +159,7 @@
 
 ---
 
-## 7. Design Guidelines Page
+### 7. Design Guidelines Page
 
 - **Title:** "Designing Effective Green Complete Streets"
 - **Content:**
@@ -129,7 +173,7 @@
 
 ---
 
-## 8. Examples Page
+### 8. Examples Page
 
 - **Title:** "Examples of Green Complete Streets"
 - **Content:**
@@ -144,7 +188,7 @@
 
 ---
 
-## 9. Contact/Engage Page
+### 9. Contact/Engage Page
 
 - **Title:** "Get in Touch and Get Involved"
 - **Content:**
@@ -155,7 +199,7 @@
 
 ---
 
-## 10. Footer
+### 10. Footer
 
 - **Quick Links:** Links to all the main pages.
 - **Contact Information
