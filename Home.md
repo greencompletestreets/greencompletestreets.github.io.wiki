@@ -34,8 +34,12 @@
 - **Title:** "Our Commitment to Sustainable, Inclusive Streets"
 - **Content:**
   - Overview of your mission, vision, and the importance of green complete streets.
-  - Mention key partnerships with organizations like the National Complete Streets Coalition or the Green Streets Initiative.
-    - **Reference:** [National Complete Streets Coalition](https://smartgrowthamerica.org/program/national-complete-streets-coalition/)
+     - resource hub
+     - collection of resources I've collected through my advocacy efforts
+  - Mention key partnerships with organizations
+     - Ideas:
+        - Green Streets Initiative
+        - [National Complete Streets Coalition](https://smartgrowthamerica.org/program/national-complete-streets-coalition/)
 - **CTA:** “Join Our Community” button leading to a sign-up page for newsletters or updates.
 
 ---
